@@ -2,6 +2,8 @@
 
 # postsleuth
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blackman99-postsleuth-65cc533b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blackman99-postsleuth-65cc533b)
+
 **Why isn't Postfix delivering?** postsleuth reads the queue (`postqueue -j`), the mail log and DNS, groups every stuck message by *why* it is stuck, and tells you what to do next. It works as a CLI and as an MCP server, so an AI agent can investigate a mail server without being able to touch it.
 
 ![postsleuth doctor on a server with a Gmail rate limit, an Outlook blocklist and a dead host, then the Gmail 4.7.28 playbook, one stuck message redacted, the Gmail trend and a trace](site/demo.gif)
